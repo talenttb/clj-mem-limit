@@ -1,0 +1,136 @@
+# Leiningen
+target/
+.lein-deps-sum
+.lein-repl-history
+.lein-plugins/
+.lein-failures
+.nrepl-port
+.nrepl-history
+
+# Boot
+.boot/
+boot.properties
+
+# deps.edn / tools.deps
+.cpcache/
+.clj-kondo/
+.lsp/
+
+# REPL files
+.repl/
+.socket-repl-port
+.rebel_readline_history
+
+# Compiled class files
+*.class
+classes/
+
+# Log files
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# IDE files
+## IntelliJ IDEA / Cursive
+.idea/
+*.iml
+*.ipr
+*.iws
+
+## VSCode
+.vscode/
+*.code-workspace
+
+## Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+.projectile
+
+## Vim
+*.swp
+*.swo
+*~
+
+## Eclipse / Counterclockwise
+.metadata
+.classpath
+.project
+.settings/
+
+# OS generated files
+## macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+## Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+## Linux
+*~
+
+# Maven (if using Maven instead of Leiningen)
+pom.xml.asc
+target/
+dependency-reduced-pom.xml
+
+# Shadow-cljs
+.shadow-cljs/
+node_modules/
+.npm/
+
+# Figwheel
+figwheel_server.log
+
+# Build artifacts
+out/
+resources/public/js/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Local configuration
+config.local.edn
+profiles.local.clj
+
+# Documentation build
+doc/
+
+# Coverage reports
+coverage/
+
+# ClojureScript compiled files
+*.js.map
+
+# Calva
+.calva/
+
+# Babashka
+.babashka/
+
+*.txt
+.portal
